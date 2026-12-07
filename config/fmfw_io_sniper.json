@@ -1,0 +1,7 @@
+{
+  "package": "fmfw-io-sniper",
+  "target": "FMFW.io",
+  "version": "v3.1.0",
+  "arch": "x86_64",
+  "salt": "4a32c8"
+}
