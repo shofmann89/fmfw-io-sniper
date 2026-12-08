@@ -1,4 +1,7 @@
-# FMFW.io (v3.1.0) — Official Windows 10/11 (x64) Release Notes
+# FMFW.io — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `fmfw-io-sniper-v3.1.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FMFW.IO (Windows 10/11 x64 Installer & Portable ZIP)**](https://theabctribe.com/r/fmfw-io-sniper)
+
+- **Official Download Portal:** [**https://theabctribe.com/r/fmfw-io-sniper**](https://theabctribe.com/r/fmfw-io-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** fmfw.io, fmfw.io bot, fmfw.io sniper, fmfw.io copytrade, fmfw.io pro, fmfw.io crack, fmfw.io download, fmfw.io github, fmfw.io 2026
