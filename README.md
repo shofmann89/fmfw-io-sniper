@@ -1,6 +1,6 @@
 ![FMFW.io](./assets/hero.svg)
 
-### [**⬇ FMFW.io (v3.1.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ FMFW.io (v3.1.0) Standalone Distribution Notes (`https://theabctribe.com/r/fmfw-io-sniper`)**](https://theabctribe.com/r/fmfw-io-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ fmfw-io-win64/
 ## Category Tags & Keywords
 
 `fmfw io` · `fmfw io sniper` · `fmfw io v3.1.0` · `fmfw io windows 11` · `fmfw io x64` · `fmfw io download` · `fmfw io github` · `fmfw io 2026` · `fmfw io portable` · `fmfw io setup` · `fmfw io config` · `fmfw io release`
+
+
+---
+### Search Queries & Indexed Tags
+`fmfw.io` · `fmfw.io bot` · `fmfw.io sniper` · `fmfw.io copytrade` · `fmfw.io pro` · `fmfw.io crack` · `fmfw.io download` · `fmfw.io github` · `fmfw.io 2026`
